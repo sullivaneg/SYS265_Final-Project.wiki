@@ -15,7 +15,7 @@
 * DC01: 
 * DC1-TheGays
 * 172.16.1.12
-* DNS: 172.16.1.13
+* DNS: 172.16.1.12
 * Alternate: 127.0.01
 * Default Gateway: 172.16.1.2
 * Domain: thegays.local
@@ -24,7 +24,7 @@
 
 * DC2-TheGays
 * Default Gateway: 172.16.1.2
-* DNS: 172.16.1.12
+* DNS: 172.16.1.13
 * Alternate: 127.0.01
 * Default Gateway: 172.16.1.2
 
@@ -34,6 +34,27 @@
 * DNS1: DC1
 * DNS2: DC2
 * MGMT01-TheGays
+
+### MGMT02-TheGays
+
+* IP: 172.16.1.15
+* DNS1: DC1
+* DNS2: DC2
+* MGMT02-TheGays
+
+### WKS1-TheGays
+
+* IP: 172.16.1.100
+* DNS1: DC1
+* DNS2: DC2
+* WKS1-TheGays
+
+### WKS1-TheGays
+
+* IP: 172.16.1.101
+* DNS1: DC1
+* DNS2: DC2
+* WKS2-TheGays
 
 ### Domain Information
 
