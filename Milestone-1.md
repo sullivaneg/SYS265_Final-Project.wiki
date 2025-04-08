@@ -49,7 +49,7 @@
 * DNS2: DC2
 * WKS1-TheGays
 
-### WKS1-TheGays
+### WKS2-TheGays
 
 * IP: 172.16.1.101
 * DNS1: DC1
