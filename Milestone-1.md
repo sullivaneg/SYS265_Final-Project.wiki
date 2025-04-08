@@ -24,7 +24,7 @@
 
 * DC2-TheGays
 * Default Gateway: 172.16.1.2
-* DNS: 172.16.1.13
+* DNS: 172.16.1.12
 * Alternate: 127.0.01
 * Default Gateway: 172.16.1.2
 
