@@ -6,9 +6,9 @@ The goal for this milestone was:
 * Redundant ADDS (this means that either can be down and that domain services are still provided)
 
 #Documentation
-* [Firewall Configuration]()
-* [DC1, DC2, MGMT1 Configuration and making AD DS redundant]()
-* [Domain Joining WKS1 and WKS 2]()
+* [Firewall Configuration](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Firewall-Configuration)
+* [DC1, DC2, MGMT1 Configuration and making AD DS redundant](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Configuring-a-High-Availability-Domain-Controller)
+* [Domain Joining WKS1 and WKS 2](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Configuring-and-Domain-Joining-WKS1-and-WKS2)
 
 # Link to our video for Milestone 1
 
