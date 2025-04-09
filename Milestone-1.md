@@ -13,4 +13,5 @@ The goal for this milestone was:
 # Link to our video for Milestone 1
 
 # Network Diagram end of Milestone 1
-![Network diagram example-2](https://github.com/user-attachments/assets/b902829f-2fa8-4845-99e5-fe1c7c98ca80)
+![Network diagram example-3](https://github.com/user-attachments/assets/410630e1-ecc7-4846-bdce-e64ae9dd6e60)
+
