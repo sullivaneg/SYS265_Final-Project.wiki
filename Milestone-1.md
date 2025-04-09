@@ -1,6 +1,6 @@
 # Milestone 1
 
-## Documentation
+## Documentation - Lily
 
 ### FW1-TheGays
 ![image](https://github.com/user-attachments/assets/7aec95ba-6dd5-40e2-a203-78dbcdbcfe7d)
@@ -65,3 +65,7 @@ Gay-reg
 
 ### Video Link
 
+***
+
+## Configuring a High Availability Domain Controller
+To see documentation for configuring the DCs and MGMT1. Click here
