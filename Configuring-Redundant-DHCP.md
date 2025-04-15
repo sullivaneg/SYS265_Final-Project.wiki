@@ -21,4 +21,5 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 > * * Add 172.16.1.12 and 172.16.1.13 to DNS servers
 > * * Search Domains - thegays.local
 >     
+> ![image](https://github.com/user-attachments/assets/f43f32a5-d266-4065-98e8-09ecfd8d0241)    
 > 
