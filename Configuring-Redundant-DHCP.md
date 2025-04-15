@@ -39,7 +39,7 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 > 1. Vi /etc/dhcp/dhcp.conf
 > 2. Add the following.    
 >    
-> ![image](https://github.com/user-attachments/assets/a80d3466-8751-4e40-829c-eeb6f96d4012)     
+> ![image](https://github.com/user-attachments/assets/57dba87e-8eba-411b-8795-4b079c5591fb)   
 >    
 > This will allow DHCP to switch to DHCP2 if DHCP1 fails.
 
