@@ -35,5 +35,9 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 > ![image](https://github.com/user-attachments/assets/e8ea9978-cce6-4467-8731-ab4997b5046a)     
 >    
 
-### Step 4. 
+### Step 4: Configuring DHCP Services
+> 1. Vi /etc/dhcp/dhcp.conf
+> 2. Add the following.    
+>    
+> 
 
