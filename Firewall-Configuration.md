@@ -15,3 +15,4 @@
    1. Set up the interfaces addresses similar to the screenshot below.
 
 ![image](https://github.com/user-attachments/assets/e37714a8-eb87-4bc9-9d3d-d09e9f604070)
+![image](https://github.com/user-attachments/assets/4ebf84aa-2c1e-4f96-9663-7fc30a6da3ac)
