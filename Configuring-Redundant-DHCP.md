@@ -43,4 +43,9 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 >    
 > This will allow DHCP to switch to DHCP2 if DHCP1 fails.
 
+### Step 5: Configure Firewall to allow dhcp
+> 1. ```firewall-cmd --permanent --add-service dhcp```
+> 2. ```firewall-cmd --reload```
+> 3. ```firewall-cmd --list-all```
+
 
