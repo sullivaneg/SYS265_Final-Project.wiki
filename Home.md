@@ -20,7 +20,7 @@ The goal of this project is to build a medium-sized enterprise from scratch. Thi
 | MGMT1-TheGays | 172.16.1.14  | Server 2019 GUI                                   | [High Availability Domain Controller](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Configuring-a-High-Availability-Domain-Controller) |
 | WKS1-TheGays  | 172.16.1.100 | Windows 10                                        | [[Configuring and Domain Joining WKS1 and WKS2]] |
 | WKS2-TheGays  | 172.16.1.101 | Windows 10                                        | [[Configuring and Domain Joining WKS1 and WKS2]] |
-| MGMT2         |              | Ubuntu                                            | [[Configuring a Linux Management Box]] |
+| MGMT2         | 172.16.1.16  | Ubuntu                                            | [[Configuring a Linux Management Box]] |
 | DFS1          |              | Server 2019 Core                                  | (Not configured yet) |
 | DFS2          |              | Server 2019 Core                                  | (Not configured yet) |
 | Util          | 172.16.1.15  | RockyOS                                           | [[Rocky Linux Util Box Configuration]] |
