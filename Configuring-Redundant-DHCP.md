@@ -25,4 +25,7 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 >     
 > 4. back -> Set System Hostname    
 >    
-> 
+> ![image](https://github.com/user-attachments/assets/40729c71-9a73-4414-95ce-9b6311ec72b0)     
+>    
+
+
