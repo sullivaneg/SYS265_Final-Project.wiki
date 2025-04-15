@@ -6,3 +6,8 @@
    1. `sudo adduser gay-adm` (Follow the prompts accordingly)
    2. `sudo usermod -aG sudo gay-adm`
 2. Edit the default netplan file to include the following information contained in the screenshot below. (`sudo nano /etc/netplan/insert-netplan-file-here)
+
+![image](https://github.com/user-attachments/assets/f70a517b-3405-4002-a6ba-bdabfa685209)
+
+3. Install ansible controller onto MGMT-02
+   1. 
