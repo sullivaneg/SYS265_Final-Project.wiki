@@ -23,4 +23,4 @@ The goal of this project is to build a medium-sized enterprise from scratch. Thi
 | MGMT2         |              | Ubuntu                                            | [[Configuring a Linux Management Box]] |
 | DFS1          |              | Server 2019 Core                                  | (Not configured yet) |
 | DFS2          |              | Server 2019 Core                                  | (Not configured yet) |
-| Util          |              | RockyOS                                           | (Not configured yet) |
+| Util          | 172.16.1.15  | RockyOS                                           | [[Rocky Linux Util Box Configuration]] |
