@@ -18,4 +18,7 @@
 ![image](https://github.com/user-attachments/assets/4ebf84aa-2c1e-4f96-9663-7fc30a6da3ac)
 
 4. Do a similar setup for the LAN interface, with the IP address being 172.16.1.2.
-5. On MGMT01-TheGays, got to the LAN IP address listed above
+5. On MGMT01-TheGays, proceed to a web browser and navigate to the LAN IP address listed above.
+6. Login with the default pfsense credentials of...
+   1. Username: admin
+   2. Password: pfsense
