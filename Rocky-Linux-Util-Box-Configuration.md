@@ -8,4 +8,7 @@
 
 ![image](https://github.com/user-attachments/assets/1614af18-7ae1-4e23-a081-4da39635fde3)
 
-3. Install and configure realm and domain join util-TheGays.
+3. Install and configure realm and domain join util-TheGays using the following commands.
+   1. 'sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd'
+   2. `realm join --Gay-adm@THEGAYS.LOCAL THEGAYS.LOCAL`
+   3. `realm list`
