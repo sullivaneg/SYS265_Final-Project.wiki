@@ -12,3 +12,5 @@
    1. 'sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd'
    2. `realm join --Gay-adm@THEGAYS.LOCAL THEGAYS.LOCAL`
    3. `realm list`
+4. When running `realm list` successfully, it should look like this.
+![image](https://github.com/user-attachments/assets/7bd5016a-7004-4e13-a484-d1d933b2ffcc)
