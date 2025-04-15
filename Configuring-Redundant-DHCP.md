@@ -22,4 +22,7 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 > * * Search Domains - thegays.local
 >     
 > ![image](https://github.com/user-attachments/assets/f43f32a5-d266-4065-98e8-09ecfd8d0241)    
+>     
+> 4. back -> Set System Hostname    
+>    
 > 
