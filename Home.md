@@ -13,8 +13,8 @@ The goal of this project is to build a medium-sized enterprise from scratch. Thi
 | ------------- | ------------ | ------------------------------------------------- | -------------------- |
 | FW1-TheGays   | 172.16.1.2   | PFSense Firewall between SYS265-WAN and GROUP-LAN | [[Firewall Config]]  |
 | Docker        |              | Ubuntu                                            | (Not configured yet) |
-| DHCP1         |              | RockyOS                                           | [[Configuring Redundant DHCP]] |
-| DHCP2         |              | RockyOS                                           | [[Configuring Redundant DHCP]] |
+| DHCP1         | 172.16.1.10  | RockyOS                                           | [[Configuring Redundant DHCP]] |
+| DHCP2         | 172.16.1.11  | RockyOS                                           | [[Configuring Redundant DHCP]] |
 | DC1-TheGays   | 172.16.1.12  | Server 2019 Core                                  | [High Availability Domain Controller](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Configuring-a-High-Availability-Domain-Controller) |
 | DC2-TheGays   | 172.16.1.13  | Server 2019 Core                                  | [High Availability Domain Controller](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Configuring-a-High-Availability-Domain-Controller) |
 | MGMT1-TheGays | 172.16.1.14  | Server 2019 GUI                                   | [High Availability Domain Controller](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Configuring-a-High-Availability-Domain-Controller) |
