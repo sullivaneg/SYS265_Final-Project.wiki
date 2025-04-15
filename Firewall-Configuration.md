@@ -17,4 +17,5 @@
 ![image](https://github.com/user-attachments/assets/e37714a8-eb87-4bc9-9d3d-d09e9f604070)
 ![image](https://github.com/user-attachments/assets/4ebf84aa-2c1e-4f96-9663-7fc30a6da3ac)
 
-4. Do a similar setup for the LAN interface, with the IP address 172.16.1.2.
+4. Do a similar setup for the LAN interface, with the IP address being 172.16.1.2.
+5. On MGMT01-TheGays, got to the LAN IP address listed above
