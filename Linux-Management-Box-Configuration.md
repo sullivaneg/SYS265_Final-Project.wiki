@@ -10,4 +10,5 @@
 ![image](https://github.com/user-attachments/assets/f70a517b-3405-4002-a6ba-bdabfa685209)
 
 3. Install ansible controller onto MGMT-02
-   1. 
+   1. Using the following command on mgmt02, saying y(es) to the prompts, you should have a fresh ansible install.
+      1. `sudo apt install ansible sshpass python3-paramiko`
