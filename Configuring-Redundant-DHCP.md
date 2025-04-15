@@ -28,4 +28,9 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 > ![image](https://github.com/user-attachments/assets/40729c71-9a73-4414-95ce-9b6311ec72b0)     
 >    
 
+### Step 3: Install DHCP Services
+> 1. ssh into DHCP1 from DC1: ```ssh gay-adm@172.16.1.10```
+> 2. ```sudo dnf install dhcp-server```
+
+### Step 4. 
 
