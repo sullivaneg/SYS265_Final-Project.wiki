@@ -11,7 +11,7 @@ The goal of this project is to build a medium-sized enterprise from scratch. Thi
 # VMS
 | System        | IP           | Description                                       | Notes                |
 | ------------- | ------------ | ------------------------------------------------- | -------------------- |
-| FW1-TheGays   | 172.16.1.2   | PFSense Firewall between SYS265-WAN and GROUP-LAN | [[Firewall Config]]  |
+| FW1-TheGays   | 172.16.1.2   | PFSense Firewall between SYS265-WAN and GROUP-LAN | [[Firewall Configuration]]  |
 | Docker        |              | Ubuntu                                            | (Not configured yet) |
 | DHCP1-TheGays | 172.16.1.10  | RockyOS                                           | [[Configuring Redundant DHCP]] |
 | DHCP2-TheGays | 172.16.1.11  | RockyOS                                           | [[Configuring Redundant DHCP]] |
