@@ -4,3 +4,21 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 ***
 
 # Setting up DHCP1
+
+### Step 1: Sign in and create named sudo user
+> 1. Sign in using default credentials
+> 2. ```useradd gay-adm```
+> 3. ```passwd gay-adm``` 
+> 4. ```usermod -aG wheel gay-adm```
+> 5. Exit and sign in as named sudo user
+
+### Step 2: Edit Network Configuration
+> 1. ```nmtui```
+> 2. Edit a connection -> ens192 -> edit...
+> 3. IPv4 Configuration -> Manual -> Show
+> * * Add 172.16.1.10/24 to addresses
+> * * Add 172.16.1.2 to Gateway
+> * * Add 172.16.1.12 and 172.16.1.13 to DNS servers
+> * * Search Domains - thegays.local
+>     
+> 
