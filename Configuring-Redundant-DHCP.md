@@ -130,4 +130,8 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 > ![image](https://github.com/user-attachments/assets/bffb76d9-2783-4c59-ab85-1097101bcc06)    
 >    
 
+***
 
+
+# Conclusion
+At the end of this lab we now have two DHCP servers that are redundant. So in our infrastructure if our main DHCP server goes down, the second DHCP server steps in.
