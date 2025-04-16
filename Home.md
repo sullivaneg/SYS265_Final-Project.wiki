@@ -18,7 +18,7 @@ The goal of this project is to build a medium-sized enterprise from scratch. Thi
 | DC1-TheGays   | 172.16.1.12  | Server 2019 Core                                  | [High Availability Domain Controller](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Configuring-a-High-Availability-Domain-Controller) |
 | DC2-TheGays   | 172.16.1.13  | Server 2019 Core                                  | [High Availability Domain Controller](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Configuring-a-High-Availability-Domain-Controller) |
 | MGMT1-TheGays | 172.16.1.14  | Server 2019 GUI                                   | [High Availability Domain Controller](https://github.com/sullivaneg/SYS265_Final-Project/wiki/Configuring-a-High-Availability-Domain-Controller) |
-| WKS1-TheGays  | 172.16.1.100 | Windows 10                                        | [[Configuring and Domain Joining WKS1 and WKS2]] |
+| WKS1-TheGays  | 172.16.1.125 (DHCP) | Windows 10                                        | [[Configuring and Domain Joining WKS1 and WKS2]] |
 | WKS2-TheGays  | 172.16.1.101 | Windows 10                                        | [[Configuring and Domain Joining WKS1 and WKS2]] |
 | MGMT2         | 172.16.1.16  | Ubuntu                                            | [[Linux Management Box Configuration]] |
 | DFS1          |              | Server 2019 Core                                  | (Not configured yet) |
