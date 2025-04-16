@@ -68,15 +68,15 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 > * * Add 172.16.1.12 and 172.16.1.13 to DNS servers
 > * * Search Domains - thegays.local
 >     
->   
+> ![image](https://github.com/user-attachments/assets/03d721b7-1c9e-4461-afcf-f98e0ca75848)     
 >     
 > 4. back -> Set System Hostname    
 >    
-> ![image](https://github.com/user-attachments/assets/40729c71-9a73-4414-95ce-9b6311ec72b0)     
+> ![image](https://github.com/user-attachments/assets/2699c359-cb38-42e2-a488-64ed9a72501d)     
 >    
 
 ### Step 3: Install DHCP Services
-> 1. ssh into DHCP1 from DC1: ```ssh gay-adm@172.16.1.10```
+> 1. ssh into DHCP1 from DC1: ```ssh gay-adm@172.16.1.11```
 > 2. ```sudo dnf install dhcp-server```     
 >     
 > ![image](https://github.com/user-attachments/assets/e8ea9978-cce6-4467-8731-ab4997b5046a)     
