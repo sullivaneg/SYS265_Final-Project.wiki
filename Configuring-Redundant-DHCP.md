@@ -36,18 +36,23 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 >    
 
 ### Step 4: Configuring DHCP Services
-> 1. Vi /etc/dhcp/dhcp.conf
+> 1. Vi /etc/dhcp/dhcpd.conf
 > 2. Add the following.    
 >    
-> ![image](https://github.com/user-attachments/assets/57dba87e-8eba-411b-8795-4b079c5591fb)   
->    
+> ![image](https://github.com/user-attachments/assets/656decfe-c04c-4071-8267-8d1b9315429d)
+> 
+> I was using PowerShell to ssh in but then PowerShell started getting funky and putting random characters all over my nano file so that's why I'm directly in the DHCP VMS.    
 > This will allow DHCP to switch to DHCP2 if DHCP1 fails.
 
 ### Step 5: Configure Firewall to allow dhcp
 > 1. ```firewall-cmd --permanent --add-service dhcp```
-> 2. ```firewall-cmd --reload```
-> 3. ```firewall-cmd --list-all```
-
+> 2. ```firewall-cmd --permanent --add-port 647/tcp``` This is the failover port
+> 3. ```firewall-cmd --permanent --add-port 67/udp``` DHCP port
+> 4. ```firewall-cmd --permanent --add-port 68/udp``` DHCP port
+> 5. ```firewall-cmd --reload```
+> 6. ```firewall-cmd --list-all```
+> 7. ```systemctl enable dhcpd```
+> 8. ```systemctl start dhcpd```
 
 ***
 # Setting up DHCP2
@@ -77,21 +82,24 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 
 ### Step 3: Install DHCP Services
 > 1. ssh into DHCP1 from DC1: ```ssh gay-adm@172.16.1.11```
-> 2. ```sudo dnf install dhcp-server```     
->     
-> ![image](https://github.com/user-attachments/assets/e8ea9978-cce6-4467-8731-ab4997b5046a)     
+> 2. ```sudo dnf install dhcp-server```         
 >    
 
 ### Step 4: Configuring DHCP Services
-> 1. Vi /etc/dhcp/dhcp.conf
+> 1. Vi /etc/dhcp/dhcpd.conf
 > 2. Add the following.    
->    
-> ![image](https://github.com/user-attachments/assets/57dba87e-8eba-411b-8795-4b079c5591fb)   
->    
-> This will allow DHCP to switch to DHCP2 if DHCP1 fails.
+>     
+> ![image](https://github.com/user-attachments/assets/264b12a0-7f11-4631-9283-76b08d193670)     
+>
+
 
 ### Step 5: Configure Firewall to allow dhcp
 > 1. ```firewall-cmd --permanent --add-service dhcp```
-> 2. ```firewall-cmd --reload```
-> 3. ```firewall-cmd --list-all```
+> 2. ```firewall-cmd --permanent --add-port 647/tcp``` This is the failover port
+> 3. ```firewall-cmd --permanent --add-port 67/udp``` DHCP port
+> 4. ```firewall-cmd --permanent --add-port 68/udp``` DHCP port
+> 5. ```firewall-cmd --reload```
+> 6. ```firewall-cmd --list-all```
+> 7. ```systemctl enable dhcpd```
+> 8. ```systemctl start dhcpd```
 
