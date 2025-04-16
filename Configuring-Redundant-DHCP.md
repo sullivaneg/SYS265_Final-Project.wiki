@@ -103,3 +103,31 @@ In this step of our final project, we will be configuring DHCP1 and DHCP2 to be 
 > 7. ```systemctl enable dhcpd```
 > 8. ```systemctl start dhcpd```
 
+***
+# Test that it works
+### Step 1: Add WKS1-TheGays to the dhcp server. 
+> 1. In WKS1-TheGays: Navigate to "Network and Internet Settings" -> "Network and Sharing Center" -> "Ethernet0" -> Properties
+> 2. Go to IPv4 Properties   
+> 3. Click on "Obtain an IP address automatically"
+> 4. Go to powershell ```ipconfig /all```
+> 5. ```ipconfig /release```
+> 6. ```ipconfig /renew```
+> 7. ```ipconfig /all``` You should see that WKS1-TheGays is getting it's dhcp ip address from 172.16.1.10.    
+>    
+> ![image](https://github.com/user-attachments/assets/05ab00a7-e8bd-440c-9171-536a3c2a1b29)    
+>
+
+### Step 2: Kill DHCP1, release and renew
+> 1. Power off DHCP1    
+>    
+> ![image](https://github.com/user-attachments/assets/127475f5-63ef-4119-9f15-65d58f5ed7a9)    
+>    
+> 2. Go back to WKS1-TheGays
+> 3. ```ipconfig /release```
+> 4. ```ipconfig /renew```
+> 5. ```ipconfig /all``` and you should see that the WKS is now getting leased an ip from 172.16.1.11    
+>    
+> ![image](https://github.com/user-attachments/assets/bffb76d9-2783-4c59-ab85-1097101bcc06)    
+>    
+
+
