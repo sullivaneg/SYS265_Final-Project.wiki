@@ -22,7 +22,7 @@
 Issue: Lily told me that MGMT can ping by hostname outside of the network but not within the network. -Emma 
 
 ### YAML FILE!
-The Netplan configuration file needed a search domain. I added one line to the config file. The I ```sudo Netplan generate``` and ```sudo Netplan apply```.     
+The Netplan configuration file needed a search domain. I added one line to the config file. Then I did ```sudo Netplan generate``` and ```sudo Netplan apply```.     
      
 <img width="804" alt="Screenshot 2025-04-17 at 7 19 54 PM" src="https://github.com/user-attachments/assets/5e926246-db16-4960-839f-a039011c4db3" />
 
