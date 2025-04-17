@@ -16,3 +16,10 @@
 
 ![image](https://github.com/user-attachments/assets/1a494cf0-2cd1-489b-b97d-265e68388b7e)
 
+***
+
+# MGMT02-Troubleshooting
+Issue: Lily told me that MGMT can ping by hostname outside of the network but not within the network. -Emma 
+
+### Information Gathering: 
+* 
