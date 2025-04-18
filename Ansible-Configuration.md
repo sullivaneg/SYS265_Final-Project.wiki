@@ -21,5 +21,5 @@
 
 ## Pinging The Machines in Your Inventory
 
-1. Execute the ping function from ansible using this command. 
+1. Execute the ping function from ansible using this command within the roles directory we created in the first section. 
    1. `ansible all -m ping -i inventory.txt`
