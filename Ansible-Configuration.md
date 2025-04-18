@@ -23,3 +23,6 @@
 
 1. Execute the ping function from ansible using this command within the roles directory we created in the first section. 
    1. `ansible all -m ping -i inventory.txt`
+2. You should get something like this when running this command.
+
+![image](https://github.com/user-attachments/assets/b58e592f-5d78-4297-9e89-15c44bd91f9f)
