@@ -1,4 +1,4 @@
-# Ansible on MGMT01 Configuration
+# Ansible on MGMT02 Configuration
 
 ## Installing Ansible
 
