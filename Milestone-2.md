@@ -16,4 +16,6 @@ The goal for this milestone was:
 
 # Network Diagram end of Milestone 2
 
+![Network diagram example](https://github.com/user-attachments/assets/4ba4ee38-2607-43ec-9009-60f8e25716d0)
+
 
