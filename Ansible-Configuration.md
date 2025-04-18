@@ -14,3 +14,9 @@
    3. `echo DHCP2-TheGays >> inventory.txt`
 3. Then execute the ping function from ansible using this command. 
    1. `ansible all -m ping -i inventory.txt`
+
+## Setting Up Passwordless Login
+
+1. Create sudo users on each machine with the same password. They can be named whatever you desire.
+2. Using `ssh-keygen`, generate a public and private key. You can share these keys to a specific user by using the command `ssh-copy-id deployer@DHCP1-TheGays`
+3. Once those are copied over, you should be all set for passwordless login.
