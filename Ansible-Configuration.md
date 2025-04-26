@@ -30,6 +30,27 @@
 
 ***
 
+# Adding Util to Ansible
+
+### Step 1: Create deployer account on Util-TheGays
+> 1. ```sudo useradd deployer```
+> 2. ```sudo passwd deployer```
+> 3. ```sudo usermod -aG wheel deployer```
+> 4. Exit out and sign back in as deployer
+
+### Step 2: Copy rsa key to Util
+> 1. ssh into mgmt02-TheGays from mgmt01-TheGays
+> 2. ```ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@Util-TheGays```
+
+### Step 3: Attempt Passwordless Login
+> 1. ```eval $(ssh-agent)```
+> 2. ```ssh-add -t 14400```
+> 3. ```ssh deployer@Util-TheGays```      
+>        
+> 
+
+***
+
 # Installing nmap using Ansible Playbook
 ### Step 1: Add Util to Ansible
 > 1. Add Util to inventory.txt
