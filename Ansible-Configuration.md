@@ -51,16 +51,16 @@
 >       
 > Passwordless Login works!
 
+### Step 4: Add Util to Ansible
+> 1. Add Util to inventory.txt
+> 2. Add DHCP and UTIL groups     
+>       
+> 
+
 
 ***
 
 # Installing nmap using Ansible Playbook
-### Step 1: Add Util to Ansible
-> 1. Add Util to inventory.txt
-> 2. Create Rocky and Ubuntu groups       
->       
-> ![image](https://github.com/user-attachments/assets/d55728c5-ff2c-4c4a-986a-0d4537a3ede0)       
->      
 
 ### Step 2: Flight Check
 > 1. Check that we can ping all hosts in inventory.txt      
