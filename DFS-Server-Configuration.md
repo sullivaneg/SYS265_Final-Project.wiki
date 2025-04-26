@@ -5,5 +5,27 @@
 1. Use sconfig to set up computer name, domain, and static IPs.
    1. Set hostname using the "2." option.
 ![image](https://github.com/user-attachments/assets/c44c3e20-50da-4e99-88eb-04e16bc7a099)
+
    2. Set static IP and DNS servers by selecting the "8." option and then using the following image as a reference, set your Primary and Secondary DNS, static IP, and Default Gateway.
+
 ![image](https://github.com/user-attachments/assets/f4369e4d-dc0f-4f94-9ae0-7889cdcefcd3)
+
+   3. Then, return to the main selection menu, select option 1 and follow the prompts to connect to your domain.
+
+![image](https://github.com/user-attachments/assets/3a47c127-644a-4536-b828-0c0b95f49a85)
+
+2. Add DNS AAA & PTR Records for the two new boxes on both DNS servers.
+
+![image](https://github.com/user-attachments/assets/deaad2ea-882e-4a91-8aef-943db51fc8de)
+
+![image](https://github.com/user-attachments/assets/805b389a-326d-4797-96fe-5e10bb41cf07)
+
+3. On Server Manager in MGMT01, select the "Manage" button and then click "Add Server".
+
+![image](https://github.com/user-attachments/assets/d2e67ed9-a88e-4f1b-ae69-9caf18da670a)
+
+4. Then you can use the search bar to find both the servers you're looking for. 
+
+![image](https://github.com/user-attachments/assets/82ef6623-eed7-4227-a705-844825b7aef8)
+
+5. Now you're all set to begin setting up your DFS. 
