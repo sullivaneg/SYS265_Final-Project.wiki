@@ -36,7 +36,7 @@ DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be re
 ## Test 2.1
 Demonstrating that DHCP still works on WKS1 after DHCP1 being shut off.       
 
-https://github.com/user-attachments/assets/80d05d69-44ff-4976-8e3f-3b332ff84200
+https://github.com/user-attachments/assets/9f026374-cc31-4937-8147-4d7c2f4ba8d9
 
 
 ## Test 2.2 
