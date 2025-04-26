@@ -55,15 +55,16 @@
 > 1. Add Util to inventory.txt
 > 2. Add DHCP and UTIL groups     
 >       
-> 
-
+> ![image](https://github.com/user-attachments/assets/e023d41f-9c69-4c8d-a7ed-b5e04b9d9639)     
+>   
 
 ***
-
 # Installing nmap using Ansible Playbook
 
-### Step 2: Flight Check
-> 1. Check that we can ping all hosts in inventory.txt      
->      
+### Step 1: Flight Check
+> 1. Check that we can ping all hosts in inventory.txt    
+>    
+> ![image](https://github.com/user-attachments/assets/f7634f1a-de77-4440-a3b5-c2744a4657ac)
 > 
+
 
