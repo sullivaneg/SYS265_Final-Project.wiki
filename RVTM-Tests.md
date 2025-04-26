@@ -34,7 +34,10 @@ Connectivity Testing for MGMT1.
 DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
 
 ## Test 2.1
-Demonstrating that DHCP still works on WKS1 after DHCP1 being shut off.
+Demonstrating that DHCP still works on WKS1 after DHCP1 being shut off.       
+
+https://github.com/user-attachments/assets/80d05d69-44ff-4976-8e3f-3b332ff84200
+
 
 ## Test 2.2 
 Demonstrating that DHCP still works on WKS1 after DHCP2 being shut off.
