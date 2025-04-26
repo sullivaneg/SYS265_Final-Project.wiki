@@ -10,6 +10,7 @@ The goal for this milestone was:
 
 # Documentation
 * [[Docker Configuration]]
+* [[DFS Server Configuration]]
 
 # Link to our video for Milestone 3
 
