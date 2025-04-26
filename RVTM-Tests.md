@@ -21,7 +21,11 @@ Connectivity Testing for WKS 1.
 ![image](https://github.com/user-attachments/assets/5e5bedae-db46-4081-9cb8-e591b568e9b0)
 
 ## Test 1.4 
-Connectivity Testing for WKS 2
+Connectivity Testing for WKS 2.      
+![image](https://github.com/user-attachments/assets/d51c2eba-35a4-447b-b176-1bc71fd9f73f)
 
 ## Test 1.5
-Connectivity Testing for MGMT1
+Connectivity Testing for MGMT1.      
+![image](https://github.com/user-attachments/assets/a8009c0a-9aac-4787-b9f7-f7f8b2b642e3)
+
+***
