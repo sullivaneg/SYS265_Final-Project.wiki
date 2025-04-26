@@ -41,6 +41,7 @@ https://github.com/user-attachments/assets/9f026374-cc31-4937-8147-4d7c2f4ba8d9
 
 ## Test 2.2 
 Demonstrating that DHCP still works on WKS1 after DHCP2 being shut off.
+<img width="1498" alt="image" src="https://github.com/user-attachments/assets/7662d7fd-6d74-4208-9ced-64faea7eff90" />
 
 ***
 
