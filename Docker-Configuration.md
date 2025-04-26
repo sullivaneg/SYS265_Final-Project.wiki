@@ -30,6 +30,6 @@ Source: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-
 
 ## Using MediaWiki with Docker
 
-Sources:
+Source: https://hub.docker.com/_/mediawiki
 
 
