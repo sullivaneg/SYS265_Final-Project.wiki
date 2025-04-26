@@ -11,4 +11,16 @@ In this test we demonstrate that if you shut down DC2 you are still able to use 
 
 https://github.com/user-attachments/assets/3d9f40d7-2c9e-403a-88d2-d96acccfe65c
 
+***
+
 # Requirement 1.1
+Derived - Connectivity Testing for Milestone 1. WKS1, WKS2, and MGMT1 should be able to get to internet resources via fw1 by Name and IP Address.
+
+## Test 1.3
+Connectivity Testing for WKS 1
+
+## Test 1.4 
+Connectivity Testing for WKS 2
+
+## Test 1.5
+Connectivity Testing for MGMT1
