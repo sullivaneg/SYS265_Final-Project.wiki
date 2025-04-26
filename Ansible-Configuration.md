@@ -67,4 +67,10 @@
 > ![image](https://github.com/user-attachments/assets/f7634f1a-de77-4440-a3b5-c2744a4657ac)
 > 
 
+### Step 2: Create nmap playbook
+> 1. Navigate to ~/ansible/roles
+> 2. Create a directory called nmap-installation
+> 3. Create a file within that directory called install_nmap.yml
+>      
+> 
 
