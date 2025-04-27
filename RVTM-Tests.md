@@ -43,7 +43,6 @@ https://github.com/user-attachments/assets/9f026374-cc31-4937-8147-4d7c2f4ba8d9
 Demonstrating that DHCP still works on WKS1 after DHCP2 being shut off.
 
 https://github.com/user-attachments/assets/cdf01b74-ca46-4941-bb60-7fac5e4d6afa
-![image](https://github.com/user-attachments/assets/5505328a-2c5e-41d3-a8a0-63bf7a7e813d)
 
 ***
 
@@ -58,4 +57,5 @@ Util will be a system that you can provision with a new application via MGMT2 an
 In this test you will see that nmap was downloaded on UTIL using ansible-playbook. 
 
 <img width="860" alt="Screenshot 2025-04-26 at 8 28 07 PM" src="https://github.com/user-attachments/assets/48555642-1360-40e5-ac2b-428c8f0a4057" />
+![image](https://github.com/user-attachments/assets/8e0c961c-ebe0-4ce8-8fb9-8e240b5cdcfe)
 
