@@ -75,6 +75,7 @@ Testing to see if Python is installed on DHCP1.
 
 ***
 # Requirement 13
+Use Ansible to add a new Linux local user can be an SSH user or one with a password.
 
 ## Test 13.1
 Using ansible-playbook to create a new local linux user. 
