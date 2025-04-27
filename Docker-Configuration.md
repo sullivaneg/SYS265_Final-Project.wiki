@@ -34,4 +34,12 @@ Source: https://hub.docker.com/_/mediawiki
 
 # Adding Docker to Ansible
 
+### Step 1: Create deployer account on Docker-TheGays
+> 1. ```sudo useradd deployer```
+> 2. ```sudo passwd deployer```
+> 3. ```sudo usermod -aG sudo deployer```
+> 4. Exit out and sign back in as deployer
+
+
+
 
