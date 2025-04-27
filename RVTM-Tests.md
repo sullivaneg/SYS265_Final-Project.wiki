@@ -72,3 +72,14 @@ I installed a Python interpreter on DHCP1 using yum in ansible-playbook.
 ## Test 12.2 
 Testing to see if Python is installed on DHCP1. 
 ![image](https://github.com/user-attachments/assets/e2638202-693f-48e0-844d-5d9ebd04ca78)
+
+***
+# Requirement 13
+
+## Test 13.1
+Using ansible-playbook to create a new local linux user. 
+![image](https://github.com/user-attachments/assets/a87a77fc-4831-4636-baea-60e4eb07d4fa)
+
+## Test 13.2
+SSHing into that user.
+![image](https://github.com/user-attachments/assets/116d034d-eec2-40f3-acf8-a81c82f10ead)
