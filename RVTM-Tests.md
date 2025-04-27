@@ -48,3 +48,13 @@ https://github.com/user-attachments/assets/cdf01b74-ca46-4941-bb60-7fac5e4d6afa
 
 # Requirement 3
 
+***
+
+# Requirement 4
+Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
+
+## Test 4
+In this test you will see that nmap was downloaded on UTIL using ansible-playbook. 
+
+<img width="860" alt="Screenshot 2025-04-26 at 8 28 07 PM" src="https://github.com/user-attachments/assets/48555642-1360-40e5-ac2b-428c8f0a4057" />
+
