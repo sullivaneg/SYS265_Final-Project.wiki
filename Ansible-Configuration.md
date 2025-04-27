@@ -72,5 +72,12 @@
 > 2. Create a directory called nmap-installation
 > 3. Create a file within that directory called install_nmap.yml
 >      
-> 
+> ![image](https://github.com/user-attachments/assets/02bdaef3-ec01-4e9b-bb02-f1a94134ca47)      
+>     
+> 4. ```ansible-playbook -i inventory.txt /nmap-installation/install_nmap.yml```    
+>    
+> ![image](https://github.com/user-attachments/assets/9a0af293-b4b4-42a2-ade7-cdebff1a7cd1)     
+>
+
+
 
