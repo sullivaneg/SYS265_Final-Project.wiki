@@ -60,3 +60,12 @@ In this test you will see that nmap was downloaded on UTIL using ansible-playboo
 
 ![image](https://github.com/user-attachments/assets/fdc393e7-f7db-417b-9ae9-0a4bf365e5f2)
 
+*** 
+
+# Requirement 12
+Use Ansible to install a yum package.
+
+##Test 12
+I installed a Python interpreter on DHCP1 using yum in ansible-playbook.
+![image](https://github.com/user-attachments/assets/57f35ddd-723b-4e40-a753-259d2811858b)
+
