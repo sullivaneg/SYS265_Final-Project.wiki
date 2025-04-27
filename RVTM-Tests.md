@@ -56,6 +56,7 @@ Util will be a system that you can provision with a new application via MGMT2 an
 ## Test 4
 In this test you will see that nmap was downloaded on UTIL using ansible-playbook. 
 
-<img width="860" alt="Screenshot 2025-04-26 at 8 28 07 PM" src="https://github.com/user-attachments/assets/48555642-1360-40e5-ac2b-428c8f0a4057" />
+<img width="860" alt="Screenshot 2025-04-26 at 8 28 07 PM" src="https://github.com/user-attachments/assets/48555642-1360-40e5-ac2b-428c8f0a4057" />     
+
 ![image](https://github.com/user-attachments/assets/fdc393e7-f7db-417b-9ae9-0a4bf365e5f2)
 
