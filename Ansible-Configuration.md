@@ -80,4 +80,12 @@
 >
 
 
+***
 
+***
+# Troubleshooting
+### Problem 1
+I could passwordless ssh into all of the boxes in inventory.txt but I couldn't escalate to sudo without a password.
+
+### Solution 1
+I didn't set this boxes up so I wasn't quite sure what Lily had and hadn't done but I discovered that the sudo file wasn't on every machine, just MGMT2-TheGays. So I added the sudoer file to all the boxes. It's fixed!
