@@ -71,6 +71,13 @@ In the screenshot below you can see all of the computers in our active directory
 
 ***
 
+# Requirement 7
+Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
+
+## Test 7
+
+***
+
 # Requirement 12
 Use Ansible to install a yum package.
 
