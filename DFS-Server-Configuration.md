@@ -32,7 +32,7 @@
 
 ***
   
-#  Installing DFS
+#  Installing File Server
 ### Step 1: Install File server role 
 > 1. Server Manager -> Manager
 > 2. Role-based or feature-based installation 
@@ -70,6 +70,58 @@
 > 12. Open Command Prompt as administrator -> ```gpupdate /force```
 
 ### Step 3: Go into Computer Manager for DFS 1 
+> 1. Go to system tools -> Shared Folders -> Shares -> Right-Click -> New Share       
+>      
+> ![image](https://github.com/user-attachments/assets/c161630f-9a0c-41fa-9870-80ce3cadd12e)      
+>       
+> 2. set file path to C:\dfs     
+>     
+> ![image](https://github.com/user-attachments/assets/733e3d72-15d6-493c-ade4-1678fa89881e)    
+>     
+> 3. Name share dfs1      
+>       
+> ![image](https://github.com/user-attachments/assets/b8921747-21ca-4607-b978-086b86eaec9b)      
+>      
+> 4. Allow Domain Admins full access & others read-only access      
+> 5. Repeat process for DFS2-Thegays      
+>        
+> ![image](https://github.com/user-attachments/assets/898b0edd-903f-47a0-a6b7-e3b977ad2110)       
+>        
+> ![image](https://github.com/user-attachments/assets/2a310dac-3e0b-45e7-ab28-8e53490caa27)      
+>      
+
+### Step 4: Testing
+![image](https://github.com/user-attachments/assets/78687f98-000f-4392-ab39-aa7ec6fcc9c2)
+
+***
+# Installing DFS
+
+### Step 1: Server Manager Install DFS Management Tools on MGMT01
+> 1. Server Manager -> manage -> add role or feature
+> 2. Role based or feature based installation -> Select Server from Server Pool -> MGMT01-TheGays   
+> 3. Install the following features      
+>      
+> ![image](https://github.com/user-attachments/assets/f8cb8e9e-e189-4ffb-8776-4ee936997021)        
+>      
+> 4. Install the following roles     
+>        
+> ![image](https://github.com/user-attachments/assets/41b13805-e689-4736-b786-2218679d29a2)       
+>     
+
+### Step 2: Add DFS replication to DFS1 and DFS2
+> 1. Add the DFS Replication Server Role to DFS1 and DFS 2      
+>      
+> ![image](https://github.com/user-attachments/assets/126e98f3-d79b-4dc2-a955-e89e460c1ce7)        
+>      
+> ![image](https://github.com/user-attachments/assets/b8dbaf7e-4ddf-462a-be63-c55eedfc3727)     
+
+### Step 3: Open DFS Management on MGMT01
+
+
+
+
+
+
 
 
 
