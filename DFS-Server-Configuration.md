@@ -160,10 +160,18 @@ One of the requirements for this project is: Create a Domain group policy that m
 
 ### Step 2: Create new group policies
 > 1. Go to server manager -> Tools -> Group Policy Management
-> 2. 
-
-
-
+> 2. Create a new GPO       
+> 3. Right click on the GPO -> edit
+> 4. In the configuration window go to Computer config. -> Administrative Template -> System -> User profile and set user home folder.       
+>       
+> ![image](https://github.com/user-attachments/assets/69f8a924-aa0b-4fe4-b73b-8a54eaca9e94)      
+>     
+> 5. Edit the policy
+>        
+> ![image](https://github.com/user-attachments/assets/3d536f93-2d93-4b4f-ad0c-a40456bdb3bb)    
+>       
+> 6. Apply the policy
+> 
 
 
 
