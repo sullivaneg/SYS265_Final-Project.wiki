@@ -157,8 +157,10 @@ One of the requirements for this project is: Create a Domain group policy that m
 >       
 > ![image](https://github.com/user-attachments/assets/a1e3898a-ab3b-4d3b-8c18-5fe3fa9c9bf2)      
 >      
-> 3. Go to server manager -> Tools -> Group Policy Management
-> 4. 
+
+### Step 2: Create new group policies
+> 1. Go to server manager -> Tools -> Group Policy Management
+> 2. 
 
 
 
