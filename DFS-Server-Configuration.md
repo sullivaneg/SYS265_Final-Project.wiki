@@ -58,7 +58,9 @@
 >         
 > ![image](https://github.com/user-attachments/assets/33850603-9e5b-4906-bd53-83bd0749a18b)       
 >      
-> 9.
+> 9. Navigate to Computer Configuration\Policies\Administrative Templates\Network\Network Connections\Windows Firewall\Domain Profile.     
+>       
+> 
 
 
 
