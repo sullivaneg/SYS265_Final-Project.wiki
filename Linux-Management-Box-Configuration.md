@@ -35,7 +35,11 @@ Now pinging by hostname within the domain works!
 ### Step 1: Install realms
 > 1. ```sudo -I```
 > 2. ```apt update```
-> 3. ```apt install realmd sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit```
+> 3. ```apt install realmd sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit```     
+>      
+> ![image](https://github.com/user-attachments/assets/c085f4cc-6c7e-4482-922c-3ee2862b177c)       
+>     
+
 
 ### Step 2: Check that DNS is working
 > 1. ```ping -c 1 mgmt01-TheGays```       
