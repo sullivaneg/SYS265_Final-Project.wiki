@@ -149,7 +149,10 @@
 One of the requirements for this project is: Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. To do this we are going to edit the roaming profiles and home directory group policies.
 
 ### Step 1: Create an Organizational Unit for the workstations
-> 1. Go to Active Directory Users and Computers 
+> 1. Go to Active Directory Users and Computers on MGMT01-TheGays -> thegays.local -> Top bar Add OU.        
+>        
+> 
+> 2. 
 
 
 
