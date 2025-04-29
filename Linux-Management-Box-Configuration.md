@@ -40,18 +40,20 @@ Now pinging by hostname within the domain works!
 > ![image](https://github.com/user-attachments/assets/c085f4cc-6c7e-4482-922c-3ee2862b177c)       
 >     
 
-
 ### Step 2: Check that DNS is working
 > 1. ```ping -c 1 mgmt01-TheGays```       
 >      
-> 
+> ![image](https://github.com/user-attachments/assets/7878770b-2f41-4906-8646-7c410c099485)       
 >      
 
 ### Step 3: Realm Join
-> 1. ``` sudo realm discover thegays.local```
+> 1. ``` sudo realm discover thegays.local```       
+>       
+> ![image](https://github.com/user-attachments/assets/fee35d1b-9af2-4012-be60-b531817cb6c3)      
+>     
 > 2. Check that required packages are installed ```sudo apt install sssd-tools sssd libnss-sss libpam-sss adcli samba-common-bin```
 > 3. ```realm join --user=gay-adm@THEGAYS.LOCAL THEGAYS.LOCAL```
 > 4. ```realm list``` should verify that we are in the domain       
 >        
-> 
+> ![image](https://github.com/user-attachments/assets/2cdb6418-6963-4072-9496-6a1825a9bd5f)          
 >      
