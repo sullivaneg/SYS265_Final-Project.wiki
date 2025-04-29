@@ -74,7 +74,17 @@ In the screenshot below you can see all of the computers in our active directory
 # Requirement 7
 Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
 
-## Test 7
+## Test 7.1
+I installed docker and docker compose to utilize the following .yml file.
+
+![image](https://github.com/user-attachments/assets/10c0fe7b-6ef0-4760-8fde-42e0075807d3)
+
+## Test 7.2
+Once docker and nginx were properly installed, we got the nginx homepage up on WKS1-TheGays.
+
+![image](https://github.com/user-attachments/assets/79069eec-a032-4813-8dc1-233530e12f87)
+
+
 
 ***
 
