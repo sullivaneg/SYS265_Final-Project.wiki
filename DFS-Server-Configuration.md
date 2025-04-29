@@ -151,8 +151,15 @@ One of the requirements for this project is: Create a Domain group policy that m
 ### Step 1: Create an Organizational Unit for the workstations
 > 1. Go to Active Directory Users and Computers on MGMT01-TheGays -> thegays.local -> Top bar Add OU.        
 >        
-> 
-> 2. 
+> ![image](https://github.com/user-attachments/assets/e5d1d268-e68d-4175-930b-3a8741db43df)        
+>     
+> 2. Add WKS to new OU     
+>       
+> ![image](https://github.com/user-attachments/assets/a1e3898a-ab3b-4d3b-8c18-5fe3fa9c9bf2)      
+>      
+> 3. Go to server manager -> Tools -> Group Policy Management
+> 4. 
+
 
 
 
