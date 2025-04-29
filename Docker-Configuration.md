@@ -30,7 +30,13 @@ Source: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-
 
 ## Using MediaWiki with Docker
 
+1. We tried to use MediaWiki, however it ended up proving to be more trouble than it's worth, so we switched to nginx.
+
 Source: https://hub.docker.com/_/mediawiki
+
+## Using nginx with Docker
+
+1. 
 
 # Adding Docker to Ansible
 
