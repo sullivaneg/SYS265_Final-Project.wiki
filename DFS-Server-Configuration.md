@@ -32,4 +32,11 @@
 
 ***
   
-#  
+#  Installing DFS
+### Step 1: Install File server role 
+> 1. Server Manager -> Manager
+> 2. Role-based or feature-based installation 
+> 3. Select Server from server pools -> DFS1
+> 4. Add Server Roles.      
+>     
+> 
