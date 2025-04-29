@@ -43,11 +43,19 @@
 >      
 > 5. Repeat for DFS2
 
-### Step 2: Go into Computer Manager for DFS 1
+### Step 2: Go into Computer Manager for DFS 1 (TROUBLESHOOTING)
 > 1. Error:      
 >      
 > ![image](https://github.com/user-attachments/assets/e3aa8ebe-5a9e-49dc-9740-60271bb3a0dc)      
 >      
-> 2. From googling the first 2 lines of the error I found this solution: 
+> 2. From googling the first 2 lines of the error I found this solution: https://www.wintips.org/fix-computer-cannot-be-connected-you-must-enable-com-network-access-in-windows-firewall/
+> 3. We're going to enable the COM+ Network Access rule on Active Directory computers to fix this issue for both DFS1 and DFS2
+> 4. In server Manager -> Manage -> Add Roles or Features
+> 5. Role based or Feature-Based Installation
+> 6. Server -MGMT01-TheGays -> Features -> Group Policy Management -> Install
+> 7. In Server Manager -> Tools -> Group Policy Management
+> 8. Under domains select thegays.local -> right click on Default Domain Policy -> edit.       
+>         
+> 
 
 
