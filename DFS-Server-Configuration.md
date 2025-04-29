@@ -1,6 +1,6 @@
 # DFS Server Configuration
 
-## Setup
+# Networking
 
 1. Use sconfig to set up computer name, domain, and static IPs.
    1. Set hostname using the "2." option.
@@ -29,3 +29,7 @@
 ![image](https://github.com/user-attachments/assets/82ef6623-eed7-4227-a705-844825b7aef8)
 
 5. Now you're all set to begin setting up your DFS. 
+
+***
+  
+#  
