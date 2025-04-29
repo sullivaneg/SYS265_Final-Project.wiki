@@ -60,7 +60,18 @@
 >      
 > 9. Navigate to Computer Configuration\Policies\Administrative Templates\Network\Network Connections\Windows Firewall\Domain Profile.     
 >       
-> 
+> ![image](https://github.com/user-attachments/assets/3ac5ba14-6da9-48c8-be18-9bc3319b64c0)       
+>      
+> 10. In the right pane double click on: Windows Firewall: Allow inbound remote administration exception
+> 11. Check Enabled and click okay       
+>       
+> ![image](https://github.com/user-attachments/assets/666b7d1f-f31b-41ec-8f56-20e230473989)        
+>       
+> 12. Open Command Prompt as administrator -> ```gpupdate /force```
+
+### Step 3: Go into Computer Manager for DFS 1 
+
+
 
 
 
