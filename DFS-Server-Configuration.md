@@ -117,6 +117,44 @@
 
 ### Step 3: Open DFS Management on MGMT01
 
+***
+# Configure DFS
+### Step 1: Create a new DFS Namespace
+> 1. In the DFS Management module right click on namespaces -> create new
+> 2. Select MGMT01 for the server
+> 3. Name it "dfsshare"
+> 4. Keep it domain based       
+>      
+> ![image](https://github.com/user-attachments/assets/a8bd265d-bed7-4e92-be70-10ed0fdfe559)      
+>    
+
+### Step 2: Create a new folder in dfsshare
+> 1. Right click on dfsshare -> new folder
+> 2. Add the paths to dfs1 and dfs2
+>     
+> ![image](https://github.com/user-attachments/assets/7451f7be-c162-4872-b0ed-16b39b02c57f)      
+>     
+> 3. Select yes so the folders can have replication     
+>     
+> ![image](https://github.com/user-attachments/assets/9156bb9e-30e6-493b-9f67-dd518c0c9f66)     
+>     
+> 4. Go through the replicate folder wizard -> Set DFS1 as the primary member -> Select Full Mesh
+> 5. Check if WKS1-TheGays can access       
+>       
+> ![image](https://github.com/user-attachments/assets/9761c0d5-5c04-41a2-9283-b7e4e18ead92)       
+>
+
+***
+# Group Policy
+One of the requirements for this project is: Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. To do this we are going to edit the roaming profiles and home directory group policies.
+
+### Step 1: Create an Organizational Unit for the workstations
+> 1. Go to Active Directory Users and Computers 
+
+
+
+
+
 
 
 
