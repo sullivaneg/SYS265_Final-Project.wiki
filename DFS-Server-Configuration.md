@@ -56,6 +56,9 @@
 > 7. In Server Manager -> Tools -> Group Policy Management
 > 8. Under domains select thegays.local -> right click on Default Domain Policy -> edit.       
 >         
-> 
+> ![image](https://github.com/user-attachments/assets/33850603-9e5b-4906-bd53-83bd0749a18b)       
+>      
+> 9.
+
 
 
