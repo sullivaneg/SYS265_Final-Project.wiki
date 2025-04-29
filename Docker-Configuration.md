@@ -38,6 +38,8 @@ Source: https://hub.docker.com/_/mediawiki
 
 1. 
 
+Source: https://stackoverflow.com/questions/69991202/how-do-i-set-up-docker-and-nginx-for-local-development
+
 # Adding Docker to Ansible
 
 ### Step 1: Create deployer account on Docker-TheGays
