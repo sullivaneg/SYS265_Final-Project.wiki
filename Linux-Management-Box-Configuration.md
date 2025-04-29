@@ -29,3 +29,25 @@ The Netplan configuration file needed a search domain. I added one line to the c
 Now pinging by hostname within the domain works!    
 <img width="755" alt="Screenshot 2025-04-17 at 7 25 45 PM" src="https://github.com/user-attachments/assets/3ea4a078-03fe-4eaf-b30e-f37aeb8e35a9" />
 
+***
+
+# Domain Joining MGMT02
+### Step 1: Install realms
+> 1. ```sudo -I```
+> 2. ```apt update```
+> 3. ```apt install realmd sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit```
+
+### Step 2: Check that DNS is working
+> 1. ```ping -c 1 mgmt01-TheGays```       
+>      
+> 
+>      
+
+### Step 3: Realm Join
+> 1. ``` sudo realm discover thegays.local```
+> 2. Check that required packages are installed ```sudo apt install sssd-tools sssd libnss-sss libpam-sss adcli samba-common-bin```
+> 3. ```realm join --user=gay-adm@THEGAYS.LOCAL THEGAYS.LOCAL```
+> 4. ```realm list``` should verify that we are in the domain       
+>        
+> 
+>      
