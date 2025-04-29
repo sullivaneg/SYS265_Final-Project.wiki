@@ -43,3 +43,11 @@
 >      
 > 5. Repeat for DFS2
 
+### Step 2: Go into Computer Manager for DFS 1
+> 1. Error:      
+>      
+> ![image](https://github.com/user-attachments/assets/e3aa8ebe-5a9e-49dc-9740-60271bb3a0dc)      
+>      
+> 2. From googling the first 2 lines of the error I found this solution: 
+
+
