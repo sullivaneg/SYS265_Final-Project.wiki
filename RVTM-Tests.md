@@ -62,6 +62,15 @@ In this test you will see that nmap was downloaded on UTIL using ansible-playboo
 
 *** 
 
+# Requirement 5
+MGMT1, DC1, DC2, DFS1, DFS2, and yoour workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all Windows systems to the domain and at least one of your Linux systems. 
+
+## Test 5
+In the screenshot below you can see all of the computers in our active directory. 
+![image](https://github.com/user-attachments/assets/f20f728e-8dbb-4dfc-9e5c-0bf4e08b6a24)
+
+***
+
 # Requirement 12
 Use Ansible to install a yum package.
 
