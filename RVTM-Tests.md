@@ -95,6 +95,19 @@ Once docker and nginx were properly installed, we got the nginx homepage up on W
 ![image](https://github.com/user-attachments/assets/79069eec-a032-4813-8dc1-233530e12f87)
 
 ***
+# Requirement 8
+Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
+
+## Test 8.1
+W1 can remote w2
+![image](https://github.com/user-attachments/assets/66343e30-ba9b-455f-9db0-a32a20c05a61)
+
+## Test 8.2
+W2 can remote desktop to W1.
+![image](https://github.com/user-attachments/assets/34bafc81-51c5-47a8-9beb-2b92eb5b7d0d)
+
+***
+
 # Requirement 10
 Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
 
