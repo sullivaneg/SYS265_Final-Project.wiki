@@ -95,7 +95,15 @@ Once docker and nginx were properly installed, we got the nginx homepage up on W
 ![image](https://github.com/user-attachments/assets/79069eec-a032-4813-8dc1-233530e12f87)
 
 ***
+# Requirement 10
+Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
 
+## Test 10
+I created a new user emma.sullivan and signed onto W1, every account that has signed onto one of the workstations has their own home directory in the dfsshare now:
+
+![image](https://github.com/user-attachments/assets/2091dd35-03ba-4435-a712-ea048c9f6f4d)
+
+***
 # Requirement 12
 Use Ansible to install a yum package.
 
