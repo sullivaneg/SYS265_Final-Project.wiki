@@ -158,7 +158,7 @@ One of the requirements for this project is: Create a Domain group policy that m
 > ![image](https://github.com/user-attachments/assets/a1e3898a-ab3b-4d3b-8c18-5fe3fa9c9bf2)      
 >      
 
-### Step 2: Create new group policies
+### Step 2: Create Home directory group policy
 > 1. Go to server manager -> Tools -> Group Policy Management
 > 2. Create a new GPO       
 > 3. Right click on the GPO -> edit
@@ -173,7 +173,13 @@ One of the requirements for this project is: Create a Domain group policy that m
 > 6. Apply the policy
 > 
 
-
+### Step 3: create Roaming Profiles group policy
+> 1. Go back to the User Profiles
+> 2. Go to the Policy "Set Roaming Profile path for all users logging onto this computer"      
+>      
+>  
+> 
+> 3. 
 
 
 
