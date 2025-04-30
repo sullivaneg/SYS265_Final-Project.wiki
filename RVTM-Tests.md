@@ -72,8 +72,10 @@ In the screenshot below you can see all of the computers in our active directory
 ***
 
 # Requirement 6
+Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
 
 ## Test 6
+In the video below, you can see that the AD group linux-admins allows the user lily.nelsen to utilize the sudo command prefix to edit the sudoers file.
 
 https://drive.google.com/file/d/1q5sUyhc8e4mBvQLhCKLokLt7ldg6UqOa/view?usp=sharing
 
