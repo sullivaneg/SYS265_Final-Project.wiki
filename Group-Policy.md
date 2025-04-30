@@ -2,7 +2,7 @@
 
 ***
 # Group Policy Remote Desktop
-[SOURCE] (https://learn.microsoft.com/en-us/answers/questions/1659509/group-policy-enable-remote-desktop-on-pcs-select-a)
+[SOURCE](https://learn.microsoft.com/en-us/answers/questions/1659509/group-policy-enable-remote-desktop-on-pcs-select-a)
 
 1. Go to Group Policy Mangement in MGMT01-Thegays
 2. In the WKS group - add new GPO
