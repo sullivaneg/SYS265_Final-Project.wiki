@@ -10,3 +10,8 @@
 3. Allow users to connect remotely by using remote desktop services
 ![image](https://github.com/user-attachments/assets/85b8c63e-78a3-4df1-83be-6638ee9451b7)
 
+***
+#Group Policy Wallpaper
+
+1. Download an image
+2. Store it in \\dfs1-thegays\dfs1\domain-files\images
