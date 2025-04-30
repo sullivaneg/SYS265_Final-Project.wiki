@@ -167,19 +167,35 @@ One of the requirements for this project is: Create a Domain group policy that m
 > ![image](https://github.com/user-attachments/assets/69f8a924-aa0b-4fe4-b73b-8a54eaca9e94)      
 >     
 > 5. Edit the policy
->        
-> ![image](https://github.com/user-attachments/assets/3d536f93-2d93-4b4f-ad0c-a40456bdb3bb)    
->       
 > 6. Apply the policy
-> 
 
 ### Step 3: create Roaming Profiles group policy
 > 1. Go back to the User Profiles
-> 2. Go to the Policy "Set Roaming Profile path for all users logging onto this computer"      
->      
->  
-> 
-> 3. 
+> 2. Go to the Policy "Set Roaming Profile path for all users logging onto this computer"     
+> 3. Set the path to your dfsshare
+> 4. ```gpupdate /force```
+
+### Step 4: Sign back in as a user
+> In the folder
+![image](https://github.com/user-attachments/assets/112170f9-0bd3-43e9-90be-2054b03caeb0)
+
+### Step 5: Troubleshooting
+I created a new user Emma.Sullivan but when I signed in it was "Unable to sign in user" so I think that maybe because when I set up the dfsshare I made it editable by admins but not users, since the admin account made a folder. 
+
+I'm going to try changing this: 
+![image](https://github.com/user-attachments/assets/70d91d73-5f33-4eb7-b166-0ec858bc5d08)
+* gpupdate /force
+* refresh dfsshare
+* add permissions for the folder
+![image](https://github.com/user-attachments/assets/9b4fc219-84d5-4e4b-b1b5-a61cd74d8717)
+* added change permissions for domain users to the dfsshare
+* sign in of emma account worked
+IT WORKED!
+![image](https://github.com/user-attachments/assets/485e6cc5-4d96-41b1-9b15-f363f3927d9f)
+
+
+
+
 
 
 
