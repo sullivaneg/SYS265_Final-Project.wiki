@@ -117,6 +117,19 @@ I created a new user emma.sullivan and signed onto W1, every account that has si
 ![image](https://github.com/user-attachments/assets/2091dd35-03ba-4435-a712-ea048c9f6f4d)
 
 ***
+# Requirement 11
+Use Ansible to install an apt package. 
+
+## Test 11.1
+I installed python on Docker-Thegays using apt. 
+![image](https://github.com/user-attachments/assets/236e8af8-810e-4ce7-8775-959ee452ef6a)
+![image](https://github.com/user-attachments/assets/00c1436c-7e92-45c4-89a9-e00050dc83ea)
+
+## Test 11.2
+Testing if python is on docker-thegays
+![image](https://github.com/user-attachments/assets/4f8438bd-0015-4d37-aba5-43571569b028)
+
+***
 # Requirement 12
 Use Ansible to install a yum package.
 
@@ -139,3 +152,8 @@ Using ansible-playbook to create a new local linux user.
 ## Test 13.2
 SSHing into that user.
 ![image](https://github.com/user-attachments/assets/116d034d-eec2-40f3-acf8-a81c82f10ead)
+
+***
+# Requirement 14
+
+##
