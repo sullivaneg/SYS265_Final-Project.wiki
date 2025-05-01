@@ -36,7 +36,9 @@ Source: https://hub.docker.com/_/mediawiki
 
 ## Using nginx with Docker
 
-1. 
+1. Your docker-compose.yml file should look something like this...
+
+![image](https://github.com/user-attachments/assets/727d328e-108b-4b40-ab22-695c9ee8b3a1)
 
 Source: https://stackoverflow.com/questions/69991202/how-do-i-set-up-docker-and-nginx-for-local-development
 
