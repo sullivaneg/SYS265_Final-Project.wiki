@@ -12,7 +12,7 @@ The goal for this milestone was:
 * [[Docker Configuration]]
 * [[DFS Server Configuration]]
 * [[Ansible Configuration]]
-* [[GPO]]
+* [[Group Policy]]
 
 # Link to our video for Milestone 3
 
