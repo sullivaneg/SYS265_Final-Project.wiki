@@ -16,7 +16,7 @@ The goal for this milestone was:
 
 # Link to our video for Milestone 3
 
-
+[Milestone 3](https://drive.google.com/file/d/1d-tpVvb4sNuzceazD0H7FeWGLMkkQMEB/view?usp=sharing)
 
 # Network Diagram end of Milestone 3
 
